@@ -1,0 +1,10 @@
+# Ignore OS specific and file explorer specific
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# AI-generated documentation and agent state
+.claude
+
+# PRPs live in the organisation-level prp folder, out of every repository history
+prp/
