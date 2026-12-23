@@ -26,8 +26,8 @@ These repositories use it from Java in two ways. **[onnx](https://github.com/one
 | --- | --- | --- |
 | 14 languages, 82,201 characters: wrong | 0.151 % | **0.146 %** |
 | Sloped, blurred, noisy, tiny print, 39,833 characters: wrong | 0.148 % | **0.088 %** |
-| Old scanned forms (FUNSD), 8,726 words: found | **93.2 %** | 93.0 % |
-| Time a page, languages | 2604 ms | **1017 ms** |
+| Old scanned forms (FUNSD), 8,726 words: found | **93.2 %** | **93.2 %** |
+| Time a page, languages | 2296 ms | **911 ms** |
 | Runs on | Windows 11 | Windows, Linux; the plain ONNX path elsewhere |
 
 As good or better on clean and spoiled print, level on old, dirty forms, and about twice as fast. All figures, with memory and the way they were taken, are [in its README](https://github.com/oneocr/onnx#compared-with-oneocrdll).
