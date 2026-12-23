@@ -30,7 +30,7 @@ These repositories use it from Java in two ways. **[onnx](https://github.com/one
 | Time a page, languages | 2604 ms | **1017 ms** |
 | Runs on | Windows 11 | Windows, Linux; the plain ONNX path elsewhere |
 
-As good or better on clean and spoiled print, level in the words found on old, dirty forms with a little more stray text, and about twice as fast. All figures, with memory and the way they were taken, are [in its README](https://github.com/oneocr/onnx#compared-with-oneocrdll). We know of no other open implementation outside the DLL that comes close to it; if you do, tell us and we will measure it too.
+As good or better on clean and spoiled print, level in the words found on old, dirty forms with a little more stray text, and about twice as fast. All figures, with memory and the way they were taken, are [in its README](https://github.com/oneocr/onnx#compared-with-oneocrdll)..
 
 The work rests on the reverse-engineering of [b1tg/win11-oneocr](https://github.com/b1tg/win11-oneocr) and others.
 
